@@ -1,23 +1,25 @@
 # Hey, I'm Shrey Vashi 👋
 
-### Aspiring AI/ML Engineer | Computer Science Student
+### Aspiring Software Engineer | Python & DSA | AI/ML Enthusiast
 
-I'm a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about building intelligent systems and developing real-world software solutions.
+I'm a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning, interested in building scalable software and intelligent applications.
 
-I believe in learning by building, experimenting with new technologies, and continuously improving my problem-solving skills.
+My focus is on developing strong software engineering fundamentals, solving problems through Data Structures & Algorithms, and exploring the practical applications of AI/ML.
 
-- 🎓 B.Tech CSE (AI/ML)
-- 🤖 Exploring Artificial Intelligence & Machine Learning
-- 💻 Practicing Data Structures & Algorithms
-- 🐍 Building projects with Python
-- ⚡ Exploring C++
-- 🚀 Interested in Applied AI, Software Engineering & Innovation
+I believe in learning by building, experimenting, and turning ideas into real-world solutions.
+
+- 🎓 B.Tech in Computer Science Engineering (AI/ML) — Parul University
+- 🐍 Strengthening Python programming and problem-solving
+- 🧠 Practicing Data Structures & Algorithms
+- 🤖 Exploring Machine Learning and Applied AI
+- ⚡ Learning C++ and strengthening programming fundamentals
+- 🚀 Interested in Software Engineering, AI/ML, and building impactful products
 
 ---
 
 ## 💻 Tech Stack
 
-### Programming Languages
+### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
@@ -28,7 +30,7 @@ I believe in learning by building, experimenting with new technologies, and cont
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
-### Tools & Technologies
+### Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -38,57 +40,43 @@ I believe in learning by building, experimenting with new technologies, and cont
 ## 🚀 Featured Projects
 
 ### 🤖 ATLAS AI — Multimodal Intelligence Engine
-An ongoing project focused on exploring multimodal AI systems and building intelligent applications.
+An AI project currently in development, focused on building a modular foundation for multimodal intelligent systems.
 
 **Tech:** Python
 
 ### 🌐 Personal Portfolio Website
-A personal website showcasing my developer journey, projects, skills, and achievements.
+My personal developer portfolio, showcasing my skills, projects, learning journey, and professional interests.
 
-**Tech:** Next.js, TypeScript
+**Tech:** Next.js, TypeScript, Tailwind CSS
+
+🔗 [View Portfolio](https://shrey-portfolio-bay.vercel.app/)
 
 ### 💰 Personal Expense Tracker
-A Python-based application for managing and tracking personal expenses using JSON for data storage.
+A Python application for managing personal expenses with JSON-based data storage and structured programming.
 
-**Tech:** Python, JSON
+**Tech:** Python, JSON, File Handling
 
-### 📚 Python Mini Projects
-A collection of Python projects built while learning programming concepts and strengthening problem-solving skills.
+### 📚 Library Management System
+A Python-based project demonstrating object-oriented programming through book and member management.
 
-**Tech:** Python
+**Tech:** Python, OOP
 
 ---
 
-## 📚 Currently Learning
+## 📖 Current Focus
 
-- Data Structures & Algorithms with C++
-- Advanced Python Programming
-- Artificial Intelligence & Machine Learning
-- Object-Oriented Programming
-- Full Stack Development
+| Area | Focus |
+|---|---|
+| Python | Advanced concepts and practical programming |
+| DSA | Problem-solving and algorithmic thinking |
+| C++ | Programming fundamentals |
+| AI/ML | Machine Learning and Applied AI |
+| Software Engineering | Building practical, maintainable applications |
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shreyvashi&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shreyvashi&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=shreyvashi&theme=tokyonight&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrey-vashi-ba4480242)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreyvashi)
-
----
-
-### 💡 My Philosophy
-
-*Learn continuously. Build consistently. Create meaningful impact.*
-
-![Profile Views](https://komarev.com/ghpvc/?username=shreyvashi&color=blueviolet&style=flat)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shreyvashi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyvashi&layout=compact
